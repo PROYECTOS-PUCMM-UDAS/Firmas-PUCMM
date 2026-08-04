@@ -31,6 +31,7 @@ function on_initialization_complete()
 
       prepopulate_from_userprofile();
       cargar_datos();
+      cargar_datos_str();
 		}
 	);
 }

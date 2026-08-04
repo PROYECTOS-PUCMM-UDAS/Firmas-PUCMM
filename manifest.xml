@@ -9,8 +9,8 @@
   <DefaultLocale>en-us</DefaultLocale>
   <DisplayName DefaultValue="Firma PUCMM"/>
   <Description DefaultValue="Complemento para establecer firma de correo"/>
-  <IconUrl DefaultValue="https://www.pucmm.edu.do/PublishingImages/firma-addin/icono.png"/>
-  <HighResolutionIconUrl DefaultValue="https://www.pucmm.edu.do/PublishingImages/firma-addin/icono.png"/>
+  <IconUrl DefaultValue="https://proyectos-pucmm-udas.github.io/Firmas-PUCMM/assets/icono.png"/>
+  <HighResolutionIconUrl DefaultValue="https://proyectos-pucmm-udas.github.io/Firmas-PUCMM/assets/icono.png"/>
   <SupportUrl DefaultValue="https://www.pucmm.edu.do"/>
   <Requirements>
     <Sets DefaultMinVersion="1.1">
@@ -110,7 +110,7 @@
       </Hosts>
       <Resources>
         <bt:Images>
-          <bt:Image id="Icon16x16" DefaultValue="https://www.pucmm.edu.do/PublishingImages/firma-addin/icono.png"></bt:Image>
+          <bt:Image id="Icon16x16" DefaultValue="https://proyectos-pucmm-udas.github.io/Firmas-PUCMM/assets/icono.png"></bt:Image>
         </bt:Images>
         <bt:Urls>
           <bt:Url id="residUrl0" DefaultValue="https://proyectos-pucmm-udas.github.io/Firmas-PUCMM/src/taskpane/HTML/editsignature.html"></bt:Url>
