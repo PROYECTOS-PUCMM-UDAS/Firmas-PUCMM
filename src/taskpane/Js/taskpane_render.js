@@ -30,8 +30,8 @@ function on_initialization_complete()
       _message = $("p#message");
 
       prepopulate_from_userprofile();
-      cargar_datos();
-      cargar_datos_str();
+      cargar_datos_usr();
+      cargar_datos_imagen();
 		}
 	);
 }
@@ -44,18 +44,6 @@ function prepopulate_from_userprofile()
   _phone_number.val(Office.context.MailboxEnums.EntityType.PhoneNumber);*/
  
 }
-var item = Office.context.mailbox.item;
-// Get an array of strings that represent contacts in the current item's body.
-var contacts = item.getEntitiesByType(Office.MailboxEnums.EntityType.Contact);
-console.log("There are " + contacts.length + " contacts.")
-contacts.forEach(function (contact) {
-    console.log("Person name: " + JSON.stringify(contact.personName));
-    console.log("Business name: " + JSON.stringify(contact.businessName));
-    console.log("Addresses: " + JSON.stringify(contact.addresses));
-    console.log("Phone numbers: " + JSON.stringify(contact.phoneNumbers));
-    console.log("Email addresses: " + JSON.stringify(contact.emailAddresses));
-    console.log("Urls: " + JSON.stringify(contact.urls));
-});
 
 function load_saved_user_info()
 {
@@ -115,11 +103,6 @@ function form_has_valid_data(name, email)
   }
 
   return true;
-}
- 
-function navigate_to_taskpane_assignsignature()
-{
-  window.location.href = 'assignsignature.html';
 }
 
 function create_user_info()
